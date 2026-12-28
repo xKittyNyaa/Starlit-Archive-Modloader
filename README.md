@@ -1,9 +1,9 @@
 **Description:**
 Modloader for Starlit Archive. It lets you install, organize and enable mods. It also features save slots letting you play on a new save file as well as keeping backup of save file.
+
 Mods are loaded while the game starts, so your installed game files are never changed. To play the normal game again, just click "Play without mods".
+
 Mods can run code inside the game and change your progress, so only install mods you trust.
-This is a fan-made tool. It is not affiliated with or endorsed by Prismaiden.
-AI disclosure: this program's code was generated with AI (Claude).
 
 **Installation instructions:**
 1. Install the .NET 10 Desktop Runtime (x64) from Microsoft if you don't have it.
