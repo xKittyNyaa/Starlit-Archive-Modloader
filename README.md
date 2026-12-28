@@ -1,17 +1,11 @@
-Description:
-
+**Description:**
 Modloader for Starlit Archive. It lets you install, organize and enable mods. It also features save slots letting you play on a new save file as well as keeping backup of save file.
-
 Mods are loaded while the game starts, so your installed game files are never changed. To play the normal game again, just click "Play without mods".
-
 Mods can run code inside the game and change your progress, so only install mods you trust.
-
 This is a fan-made tool. It is not affiliated with or endorsed by Prismaiden.
-
 AI disclosure: this program's code was generated with AI (Claude).
 
-** Installation instructions:
-
+**Installation instructions:**
 1. Install the .NET 10 Desktop Runtime (x64) from Microsoft if you don't have it.
 2. Download the zip and extract it anywhere you like.
 3. Close the game if it is running.
@@ -23,8 +17,7 @@ Windows may show a "Windows protected your PC" warning because the program is no
 
 To uninstall: delete the exe. Your mods, save slots and backups are stored in Documents\Starlit Archive Modloader. Copy out any saves you want to keep before deleting that folder.
 
-** Main features:
-
+**Main features:**
 - Install mods from .zip, .7z, .rar or a folder, with drag and drop
 - Turn mods on or off with one click
 - Change the load order when mods replace the same file
@@ -37,8 +30,7 @@ To uninstall: delete the exe. Your mods, save slots and backups are stored in Do
 - Built-in log to help find problems
 - Create a new mod from inside the app
 
-** Requirements:
-
+**Requirements:**
 - Windows (64-bit)
 - Starlit Archive: Idle Collector on Steam (made for version 1.1.3)
 - .NET 10 Desktop Runtime (x64): https://dotnet.microsoft.com/download/dotnet/10.0
