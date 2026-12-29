@@ -6,7 +6,7 @@
 
 [![Version](https://img.shields.io/github/v/release/xKittyNyaa/Starlit-Archive-Modloader?label=version&color=c9963f)](https://github.com/xKittyNyaa/Starlit-Archive-Modloader/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/xKittyNyaa/Starlit-Archive-Modloader/total?label=total%20downloads&color=8f7fd0&cacheSeconds=3600)](https://github.com/xKittyNyaa/Starlit-Archive-Modloader/releases)
-![Game version](https://img.shields.io/badge/game%20version-1.1.3-3f9c78)
+![Game version](https://img.shields.io/badge/game%20version-1.2.1-3f9c78)
 
 [**Download**](https://github.com/xKittyNyaa/Starlit-Archive-Modloader/releases/latest) · [Installation](#installation) · [Using mods](#using-mods) · [Making a mod](#making-a-mod) · [FAQ](#faq)
 
@@ -110,7 +110,7 @@ Anything in `files` replaces the game file at the same path.
   "author": "You",
   "description": "What it does",
   "category": "Interface",
-  "gameVersion": "1.1.*",
+  "gameVersion": "1.2.*",
   "styles": ["style.css"],
   "scripts": ["main.js"],
   "files": "files",
@@ -138,7 +138,7 @@ Choose **Play without mods**, or start the game from Steam. Progress you made wi
 <details>
 <summary><b>A mod stopped working after a game update. What can I do?</b></summary>
 
-Turn it off and check for a newer version of the mod. The **Log** page shows what happened during the last modded launch.
+Check for a newer version of the mod. If a mod replaces game code from an older game version, the modloader warns you when you press **Play with mods** and can start the game without it. The **Log** page shows what happened during the last modded launch.
 </details>
 
 <details>
