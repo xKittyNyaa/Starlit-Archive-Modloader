@@ -6,7 +6,7 @@
 
 [![Version](https://img.shields.io/github/v/release/xKittyNyaa/Starlit-Archive-Modloader?label=version&color=c9963f)](https://github.com/xKittyNyaa/Starlit-Archive-Modloader/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/xKittyNyaa/Starlit-Archive-Modloader/total?label=total%20downloads&color=8f7fd0&cacheSeconds=3600)](https://github.com/xKittyNyaa/Starlit-Archive-Modloader/releases)
-![Game version](https://img.shields.io/badge/game%20version-1.2.1-3f9c78)
+![Game version](https://img.shields.io/badge/game%20version-1.3.0-3f9c78)
 
 [**Download**](https://github.com/xKittyNyaa/Starlit-Archive-Modloader/releases/latest) · [Installation](#installation) · [Using mods](#using-mods) · [Making a mod](#making-a-mod) · [FAQ](#faq)
 
@@ -110,7 +110,7 @@ Anything in `files` replaces the game file at the same path.
   "author": "You",
   "description": "What it does",
   "category": "Interface",
-  "gameVersion": "1.2.*",
+  "gameVersion": "1.3.*",
   "styles": ["style.css"],
   "scripts": ["main.js"],
   "files": "files",
